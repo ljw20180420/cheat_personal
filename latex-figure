@@ -1,0 +1,20 @@
+\usepackage{subcaption}
+\usepackage{cleveref}
+
+\renewcommand{\figurename}{Figure}
+
+\captionsetup[figure]{labelformat=simple|parens, labelfont=bf, labelsep=period|space}
+\captionsetup[subfigure]{...}
+
+\renewcommand{\thefigure}{\alph{figure}|\Alph|\arabic|\roman|\Roman}
+\renewcommand{\thefigure}{\alph{thefigure}}
+
+\crefformat{figure}{\figurename~#2#1#3}
+\crefrangeformat{figure}{\figurename s~#3#1#4-#5#2#6}
+\crefmultiformat{figure}{\figurename s~#2#1#3}{~and~#2#1#3}{,~#2#1#3}{,~and~#2#1#3}
+\crefrangemultiformat{figure}{\figurename s~#3#1#4-#5#2#6}{~and~#3#1#4-#5#2#6}{,~#3#1#4-#5#2#6}{,~and~#3#1#4-#5#2#6}
+
+\crefformat{subfigure}{\figurename~#2#1#3}
+\crefrangeformat{subfigure}{\figurename s~#3#1#4-#5#2#6}
+\crefmultiformat{subfigure}{\figurename s~#2#1#3}{~and~#2#1#3}{,~#2#1#3}{,~and~#2#1#3}
+\crefrangemultiformat{subfigure}{\figurename s~#3#1#4-#5#2#6}{~and~#3#1#4-#5#2#6}{,~#3#1#4-#5#2#6}{,~and~#3#1#4-#5#2#6}
