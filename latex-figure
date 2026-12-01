@@ -1,6 +1,8 @@
 \usepackage{subcaption}
 \usepackage{cleveref}
 
+\setcounter{figure}{0}
+
 # Set caption label word
 \renewcommand{\figurename}{Figure}
 
