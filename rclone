@@ -1,1 +1,31 @@
-rclone sync lnew: rnew: --skip-links --exclude **/.conda/** --exclude **/.venv/** --exclude **/__pycache__/** --delete-excluded --progress
+rclone config
+
+# Sync file with 
+
+rclone sync lnew: rnew: \
+    --size-only \
+    --transfers 1 \
+    --checkers 2 \
+    --tpslimit 2 \
+    --skip-links \
+    --exclude .git/ \
+    --exclude .conda/ \
+    --exclude .venv/ \
+    --exclude __pycache__/ \
+    --exclude node_modules/ \
+    --delete-excluded \
+    --progress
+
+rclone sync lnew: rnew: \
+    --update \
+    --transfers 1 \
+    --checkers 2 \
+    --tpslimit 2 \
+    --skip-links \
+    --exclude .git/ \
+    --exclude .conda/ \
+    --exclude .venv/ \
+    --exclude __pycache__/ \
+    --exclude node_modules/ \
+    --delete-excluded \
+    --progress
