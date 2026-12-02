@@ -1,0 +1,32 @@
+# algo2e: Renames the algorithm environment to algorithm2e to avoid conflicts with other packages
+# ruled: Adds horizontal lines at the top and bottom of the algorithm block.
+\usepackage[algo2e, ruled]{algorithm2e}
+
+\begin{algorithm2e}
+\SetAlgoLined
+\SetKwProg{Fn}{Function}{ begin}{}
+\SetKwFor{While}{while}{do}{}
+\SetKwFor{ForEach}{foreach}{do}{}
+\SetKwFor{For}{for}{do}{}
+\Fn{$a$, $b$, ...}{
+    ...\;
+    \uIf{$a>0$ \KwSty{and} $a<100$}{
+        ...\;
+    }
+    \uElseIf{...}{
+        ...\;
+    }
+    \uElse{
+        ...\;
+    }
+    \While{...}{
+        ...\;
+    }
+    \ForEach{...}{
+        ...\;
+    }
+    \For{$i=0$ \KwTo $10$}{
+        ...\;
+    }
+\caption{...}\label{alg:...}
+\end{algorithm2e}
