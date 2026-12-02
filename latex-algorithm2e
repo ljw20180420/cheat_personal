@@ -28,5 +28,6 @@
     \For{$i=0$ \KwTo $10$}{
         ...\;
     }
+}
 \caption{...}\label{alg:...}
 \end{algorithm2e}
