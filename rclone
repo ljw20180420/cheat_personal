@@ -5,8 +5,11 @@ rclone sync lnew: rnew: \
 	--skip-links \
 	--progress \
 	--transfers 1 \
-	--checkers 2 \
-	--tpslimit 2 \
+	--checkers 1 \
+	--tpslimit 1 \
+        --retries 10 \
+        --low-level-retries 20 \
+        --retries-sleep 15s \
 	--exclude .git/ \
 	--exclude .conda/ \
 	--exclude .venv/ \
