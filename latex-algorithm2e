@@ -8,6 +8,12 @@
 \SetKwFor{While}{while}{do}{}
 \SetKwFor{ForEach}{foreach}{do}{}
 \SetKwFor{For}{for}{do}{}
+\SetKwInput{KwParam}{Parameters}
+\KwIn{...}
+\KwData{...}
+\KwParam{...}
+\KwOut{...}
+\KwResult{...}
 \Fn{$a$, $b$, ...}{
     ...\;
     \uIf{$a>0$ \KwSty{and} $a<100$}{
@@ -29,5 +35,6 @@
         ...\;
     }
 }
+\Return{}\;
 \caption{...}\label{alg:...}
 \end{algorithm2e}
