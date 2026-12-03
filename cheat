@@ -1,0 +1,8 @@
+# view the tar cheatsheet
+cheat tar
+
+# edit (or create) the foo cheatsheet
+cheat -e foo
+
+# update all git-backed cheatpaths
+cheat --update
