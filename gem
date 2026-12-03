@@ -1,0 +1,8 @@
+# Update gem itself
+gem update --system
+
+# Update globally installed gems (including Bundler)
+gem update
+
+# Optional - Remove old versions of global gems:
+gem cleanup

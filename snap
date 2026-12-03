@@ -1,0 +1,5 @@
+snap list
+
+snap refresh --list
+
+sudo snap refresh

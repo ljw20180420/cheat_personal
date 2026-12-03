@@ -1,0 +1,15 @@
+rustup update
+
+cargo install --list
+
+carge install --locked bat
+cargo install --locked desed
+cargo install --locked fd-find
+cargo install --locked --git https://github.com/prefix-dev/pixi.git pixi
+cargo install --locked resvg
+cargo install --locked ripgrep
+cargo install --locked shadowsocks-rust
+cargo install --locked tlrc
+cargo install --locked uv
+cargo install --force yazi-build
+cargo install --locked zoxide
