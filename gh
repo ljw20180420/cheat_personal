@@ -10,11 +10,12 @@ gh auth setup-git
 # show gh token
 gh auth token
 
-# show gh permission list
+# show active username
+gh auth status --json hosts --jq '.hosts."github.com"[] | select(.active == true) | .login'
+
+# show auth status, including permission list
 gh auth status
 
-# use gh token in docker to login ghcr.io for reading private packages
+# add/remove permission for reading private packages (will refresh the old token by a new one)
 gh auth refresh -s read:packages
-username=$(gh auth status --json hosts --jq '.hosts."github.com"[] | select(.active == true) | .login')
-gh auth token | docker login ghcr.io -u "${username}" --password-stdin
-
+gh auth refresh -r read:packages
