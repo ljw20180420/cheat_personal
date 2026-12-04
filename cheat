@@ -5,4 +5,4 @@ cheat tar
 cheat -e foo
 
 # update all git-backed cheatpaths
-cheat --update
+cheat -u
