@@ -1,0 +1,20 @@
+# logout gh, which clean the old https token
+gh auth logout
+
+# login gh, which regenerate a new https token
+gh auth login
+
+# make git ask for https token from gh (gh save the token to operating system's native encrypted keyring/credential manager)
+gh auth setup-git
+
+# show gh token
+gh auth token
+
+# show gh permission list
+gh auth status
+
+# use gh token in docker to login ghcr.io for reading private packages
+gh auth refresh -s read:packages
+username=$(gh auth status --json hosts --jq '.hosts."github.com"[] | select(.active == true) | .login')
+gh auth token | docker login ghcr.io -u "${username}" --password-stdin
+
