@@ -1,6 +1,9 @@
 # create a new git local repository in ~/.local/share/chezmoi
 chezmoi init
 
+# list the managed entries in the destination directory
+chezmoi managed
+
 # copy ~/.bashrc to ~/.local/share/chezmoi/dot_bashrc
 chezmoi add ~/.bashrc
 
