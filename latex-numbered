@@ -1,0 +1,18 @@
+Object / Env     | Package     | Counter         | Name Macro        | Number Macro   | Hyperref Anchor  | cleveref Type
+-----------------+-------------+-----------------+-------------------+----------------+------------------+---------------
+Figure           | LaTeX core  | figure          | \figurename       | \thefigure     | \theHfigure      | figure
+Table            | LaTeX core  | table           | \tablename        | \thetable      | \theHtable       | table
+Equation         | LaTeX core  | equation        | (none)            | \theequation   | \theHequation    | equation
+Subfigure        | subcaption  | subfigure       | (none)            | \thesubfigure  | \theHsubfigure   | subfigure
+Subtable         | subcaption  | subtable        | (none)            | \thesubtable   | \theHsubtable    | subtable
+Part             | LaTeX core  | part            | \partname         | \thepart       | \theHpart        | part
+Chapter          | LaTeX core* | chapter         | \chaptername      | \thechapter    | \theHchapter     | chapter
+Appendix         | LaTeX core  | chapter/section | \appendixname     | \thechapter    | \theHchapter     | appendix
+Section          | LaTeX core  | section         | (none)            | \thesection    | \theHsection     | section
+Subsection       | LaTeX core  | subsection      | (none)            | \thesubsection | \theHsubsection  | subsection
+Algorithm (2e)   | algorithm2e | algocf          | \algorithmcfname  | \thealgocf     | \theHalgocf      | algocf
+Algorithm (alg)  | algorithm   | algorithm       | \ALG@name         | \thealgorithm  | \theHalgorithm   | algorithm
+Listing          | listings    | lstlisting      | \lstlistingname   | \thelstlisting | \theHlstlisting  | lstlisting
+Enumerated List  | LaTeX core  | enumi..iv       | (none)            | \theenumi..iv  | \theHenumi..iv   | enumi
+Footnote         | LaTeX core  | footnote        | (none)            | \thefootnote   | \theHfootnote    | footnote
+Page             | LaTeX core  | page            | (none)            | \thepage       | \theHpage        | page
