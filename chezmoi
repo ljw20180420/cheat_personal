@@ -1,3 +1,6 @@
+# pull and apply any changes
+chezmoi update
+
 # create a new git local repository in ~/.local/share/chezmoi
 chezmoi init
 
