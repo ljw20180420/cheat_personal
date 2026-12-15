@@ -15,4 +15,5 @@ rclone sync lnew: rnew: \
 	--exclude .venv/ \
 	--exclude __pycache__/ \
 	--exclude node_modules/ \
+        --exclude .gradle/ \
 	--delete-excluded
