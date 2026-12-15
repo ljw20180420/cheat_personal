@@ -16,4 +16,5 @@ rclone sync lnew: rnew: \
 	--exclude __pycache__/ \
 	--exclude node_modules/ \
         --exclude .gradle/ \
+        --exclude .snakemake \
 	--delete-excluded
