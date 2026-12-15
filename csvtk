@@ -1,0 +1,8 @@
+# display csv
+csvtk pretty file.csv
+
+# display tsv
+csvtk pretty -t file.tsv
+
+# neglect header
+csvtk pretty -H file.csv
