@@ -1,0 +1,10 @@
+printf ">seq1\n%s\n" "ACGT" |
+blat \
+    -out=axt \
+    -stepSize=5 \
+    -repMatch=2253 \
+    -minScore=0 \
+    -minIdentity=0 \
+    ~/sdb1/ucsc/hubs/myHub/lmm10/lmm10.2bit:chr18:36923470-37904446 \
+    stdin \
+    stdout
