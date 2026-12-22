@@ -1,6 +1,9 @@
 # pull and apply any changes
 chezmoi update
 
+# sync all configs on local mechine back to chezmoi
+chezmoi re-add
+
 # create a new git local repository in ~/.local/share/chezmoi
 chezmoi init
 
