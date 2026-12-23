@@ -1,0 +1,26 @@
+# generate_env.R
+rix::rix(
+  r_ver = "frozen-edge",
+  r_pkgs = c(
+    "languageserver",
+    "lintr",
+    "jgd",
+    "devtools",
+    "tidyverse"
+  ),
+  system_pkgs = c("arf", "quarto"),
+  git_pkgs = NULL,
+  ide = "none",
+  project_path = ".",
+  overwrite = TRUE,
+  print = TRUE
+)
+
+# get temperory rix
+nix-shell -p R rPackages.rix
+
+# generate default.nix and .Rprofile
+source(generate_env.R) or Rscript generate_env.R
+
+# build default.nix
+rix::nix_build() or nix-build
