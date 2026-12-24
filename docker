@@ -1,0 +1,2 @@
+# Use host proxy when build
+docker build --network=host -t ghcr.io/ljw20180420/abc:latest -f path/to/docker/file .
